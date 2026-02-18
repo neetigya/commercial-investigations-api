@@ -1,0 +1,36 @@
+{
+    "name": "neetigya/commercial-investigations-api",
+    "version": "1.0.0",
+    "description": "PHP client for Commercial Investigations background check API - build XML requests and send orders",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Neetigya",
+            "email": "portfolio@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-simplexml": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "NexusCommerce\\CommercialInvestigations\\": "src/"
+        }
+    },
+    "suggest": {
+        "illuminate/support": "For Laravel integration (service provider and facade)"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NexusCommerce\\CommercialInvestigations\\Laravel\\CommercialInvestigationsServiceProvider"
+            ],
+            "aliases": {
+                "CommercialInvestigations": "NexusCommerce\\CommercialInvestigations\\Laravel\\CommercialInvestigationsFacade"
+            }
+        }
+    }
+}
